@@ -1,0 +1,104 @@
+C:\Users\Mi pc\Desktop\Restaurante\Restaurante\bin\Debug\Restaurante.exe.config
+C:\Users\Mi pc\Desktop\Restaurante\Restaurante\bin\Debug\Restaurante.exe
+C:\Users\Mi pc\Desktop\Restaurante\Restaurante\bin\Debug\Restaurante.pdb
+C:\Users\Mi pc\Desktop\Restaurante\Restaurante\obj\Debug\Restaurante.csproj.AssemblyReference.cache
+C:\Users\Mi pc\Desktop\Restaurante\Restaurante\obj\Debug\Restaurante.Bebidas.resources
+C:\Users\Mi pc\Desktop\Restaurante\Restaurante\obj\Debug\Restaurante.Login.resources
+C:\Users\Mi pc\Desktop\Restaurante\Restaurante\obj\Debug\Restaurante.Menú.resources
+C:\Users\Mi pc\Desktop\Restaurante\Restaurante\obj\Debug\Restaurante.Platillos.resources
+C:\Users\Mi pc\Desktop\Restaurante\Restaurante\obj\Debug\Restaurante.Postres.resources
+C:\Users\Mi pc\Desktop\Restaurante\Restaurante\obj\Debug\Restaurante.Properties.Resources.resources
+C:\Users\Mi pc\Desktop\Restaurante\Restaurante\obj\Debug\Restaurante.csproj.GenerateResource.cache
+C:\Users\Mi pc\Desktop\Restaurante\Restaurante\obj\Debug\Restaurante.csproj.CoreCompileInputs.cache
+C:\Users\Mi pc\Desktop\Restaurante\Restaurante\obj\Debug\Restaurante.exe
+C:\Users\Mi pc\Desktop\Restaurante\Restaurante\obj\Debug\Restaurante.pdb
+C:\Users\Mi pc\Desktop\Restaurante\Restaurante\obj\Debug\Restaurante.exe.config
+C:\Users\Mi pc\Desktop\Restaurante\Restaurante\obj\Debug\Restaurante.Factura.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.csproj.AssemblyReference.cache
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Bebidas.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datospostres.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_3_leches.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_atol.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_bebidas.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_cafe.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_cena.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_chocolate.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_de_paltillos.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_flan.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_panes.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_quesadillas.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_soda.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_tortas.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Factura.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Login.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Menú.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Platillos.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Postres.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Properties.Resources.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Registro.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.csproj.GenerateResource.cache
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.csproj.CoreCompileInputs.cache
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\bin\Debug\Restaurante.exe.config
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\bin\Debug\Restaurante.exe
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\bin\Debug\Restaurante.pdb
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.exe
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.pdb
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.exe.config
+D:\Memoria de 16 gb\Desarrollo de Software\Segundo año\Tecnología prof. Arcides\Módulo 4\Etapa de informarse\Restaurante\Restaurante\bin\Debug\Restaurante.exe.config
+D:\Memoria de 16 gb\Desarrollo de Software\Segundo año\Tecnología prof. Arcides\Módulo 4\Etapa de informarse\Restaurante\Restaurante\bin\Debug\Restaurante.exe
+D:\Memoria de 16 gb\Desarrollo de Software\Segundo año\Tecnología prof. Arcides\Módulo 4\Etapa de informarse\Restaurante\Restaurante\bin\Debug\Restaurante.pdb
+D:\Memoria de 16 gb\Desarrollo de Software\Segundo año\Tecnología prof. Arcides\Módulo 4\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.csproj.AssemblyReference.cache
+D:\Memoria de 16 gb\Desarrollo de Software\Segundo año\Tecnología prof. Arcides\Módulo 4\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Bebidas.resources
+D:\Memoria de 16 gb\Desarrollo de Software\Segundo año\Tecnología prof. Arcides\Módulo 4\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datospostres.resources
+D:\Memoria de 16 gb\Desarrollo de Software\Segundo año\Tecnología prof. Arcides\Módulo 4\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_3_leches.resources
+D:\Memoria de 16 gb\Desarrollo de Software\Segundo año\Tecnología prof. Arcides\Módulo 4\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_atol.resources
+D:\Memoria de 16 gb\Desarrollo de Software\Segundo año\Tecnología prof. Arcides\Módulo 4\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_bebidas.resources
+D:\Memoria de 16 gb\Desarrollo de Software\Segundo año\Tecnología prof. Arcides\Módulo 4\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_cafe.resources
+D:\Memoria de 16 gb\Desarrollo de Software\Segundo año\Tecnología prof. Arcides\Módulo 4\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_cena.resources
+D:\Memoria de 16 gb\Desarrollo de Software\Segundo año\Tecnología prof. Arcides\Módulo 4\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_chocolate.resources
+D:\Memoria de 16 gb\Desarrollo de Software\Segundo año\Tecnología prof. Arcides\Módulo 4\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_de_paltillos.resources
+D:\Memoria de 16 gb\Desarrollo de Software\Segundo año\Tecnología prof. Arcides\Módulo 4\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_flan.resources
+D:\Memoria de 16 gb\Desarrollo de Software\Segundo año\Tecnología prof. Arcides\Módulo 4\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_panes.resources
+D:\Memoria de 16 gb\Desarrollo de Software\Segundo año\Tecnología prof. Arcides\Módulo 4\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_quesadillas.resources
+D:\Memoria de 16 gb\Desarrollo de Software\Segundo año\Tecnología prof. Arcides\Módulo 4\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_soda.resources
+D:\Memoria de 16 gb\Desarrollo de Software\Segundo año\Tecnología prof. Arcides\Módulo 4\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_tortas.resources
+D:\Memoria de 16 gb\Desarrollo de Software\Segundo año\Tecnología prof. Arcides\Módulo 4\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Factura.resources
+D:\Memoria de 16 gb\Desarrollo de Software\Segundo año\Tecnología prof. Arcides\Módulo 4\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Login.resources
+D:\Memoria de 16 gb\Desarrollo de Software\Segundo año\Tecnología prof. Arcides\Módulo 4\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Menú.resources
+D:\Memoria de 16 gb\Desarrollo de Software\Segundo año\Tecnología prof. Arcides\Módulo 4\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Platillos.resources
+D:\Memoria de 16 gb\Desarrollo de Software\Segundo año\Tecnología prof. Arcides\Módulo 4\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Postres.resources
+D:\Memoria de 16 gb\Desarrollo de Software\Segundo año\Tecnología prof. Arcides\Módulo 4\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Properties.Resources.resources
+D:\Memoria de 16 gb\Desarrollo de Software\Segundo año\Tecnología prof. Arcides\Módulo 4\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Registro.resources
+D:\Memoria de 16 gb\Desarrollo de Software\Segundo año\Tecnología prof. Arcides\Módulo 4\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.csproj.GenerateResource.cache
+D:\Memoria de 16 gb\Desarrollo de Software\Segundo año\Tecnología prof. Arcides\Módulo 4\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.csproj.CoreCompileInputs.cache
+D:\Memoria de 16 gb\Desarrollo de Software\Segundo año\Tecnología prof. Arcides\Módulo 4\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.exe
+D:\Memoria de 16 gb\Desarrollo de Software\Segundo año\Tecnología prof. Arcides\Módulo 4\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.pdb
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\bin\Debug\Restaurante.exe.config
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\bin\Debug\Restaurante.exe
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\bin\Debug\Restaurante.pdb
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Bebidas.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datospostres.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_3_leches.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_atol.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_bebidas.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_cafe.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_cena.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_chocolate.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_de_paltillos.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_flan.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_panes.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_quesadillas.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_soda.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_tortas.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Factura.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Login.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Menú.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Platillos.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Postres.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Properties.Resources.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Registro.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.csproj.GenerateResource.cache
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.exe
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.pdb
